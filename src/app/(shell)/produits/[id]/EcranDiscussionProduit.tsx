@@ -12,6 +12,7 @@ import { BarreDeSaisie } from "@/components/discussion/BarreDeSaisie";
 import { useDefilementBas } from "@/lib/defilement";
 import type { ConversationProduit, ItemFil, ProduitConversationHeader } from "@/lib/types";
 import { useRetour } from "@/lib/navigation";
+import { BoutonAppel } from "@/components/appel/BoutonAppel";
 
 /**
  * Discussion produit — même logique de conversation que
@@ -132,6 +133,9 @@ export function EcranDiscussionProduit({ produitId }: { produitId: number }) {
 
             <p className="min-w-0 flex-1 truncate text-sm font-bold text-brand-ink">{nomProduit}</p>
           </button>
+
+          {/* Appeler la Coordination : dans l'app, par téléphone ou WhatsApp. */}
+          <BoutonAppel produitId={produitId} className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#F5F7FA]" />
 
           {/* Même icône que l'onglet "Paiement" de la nav du bas, mais une
               fonctionnalité différente propre à cet écran : "Centre de
