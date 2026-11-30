@@ -194,6 +194,8 @@ export type MessageConversation = {
   fichier: string | null;
   donnees: DonneesCommandeCreee | DonneesRapport | DonneesPropositionPrix | null;
   date_envoi: string;
+  /** Carte « Nouvelle commande » : statut et activité en direct de la commande (une seule carte par commande dans le fil). */
+  suivi_commande?: CommandeCarte | null;
 };
 
 export type ItemFil =
